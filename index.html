@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hit-Ball</title>
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            font-family: 'Space Mono', monospace;
+            background-color: #000;
+        }
+
+        .scoreContainer {
+            position: fixed;
+            color: white;
+            font-size: 16px;
+            margin-top: 5px;
+            margin-left: 5px;
+            user-select: none;
+        }
+
+        .card-container {
+            width: 320px;
+            background: #ffffff;
+            border: 4px solid #000000;
+            box-shadow: 8px 8px 0 #000;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .lower-container {
+            padding: 60px 20px 30px;
+            text-align: center;
+        }
+
+        .lower-container h3 {
+            margin: 0;
+            font-size: 24px;
+            font-weight: bold;
+            color: #000;
+        }
+
+        .dev-info {
+            margin-top: 25px;
+        }
+
+        .lower-container h4 {
+            margin: 5px 0 15px;
+            font-size: 14px;
+            color: #333;
+            font-weight: normal;
+        }
+
+        .lower-container h4 a{
+            margin: 5px 0 15px;
+            font-size: 14px;
+            color: #333;
+            font-weight: normal;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: wheat;
+            color: #333;
+            text-decoration: none;
+            font-weight: bold;
+            border: 3px solid #000;
+            box-shadow: 4px 4px 0 #000;
+            transition: all 0.2s ease;
+        }
+
+        .btn:hover {
+            background: #fff;
+            color: #000;
+            border: 3px solid #000;
+            box-shadow: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="scoreContainer">
+        <span>Score: </span>
+        <span id="score">0</span>
+    </div>
+
+    <div class="card-container">
+
+        <div class="lower-container">
+            <div>
+                <h3 id="gameOverScore">0</h3>
+                <h4>Point</h4>
+            </div>
+            <div>
+                <button href="#" class="btn">Start Game</button>
+            </div>
+
+            <div class="dev-info">
+                <h4><a href="https://www.linkedin.com/in/jayesh-rewani-9b463632a/" target="_blank">About The Hit-Ball Game Developer</a></h4>
+            </div>
+        </div>
+
+    </div>
+
+    <canvas></canvas>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+        integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
